@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Gallery.MainPage"
+             xmlns:vm="clr-namespace:Gallery.ViewModels"
+             x:DataType="vm:MainViewModel">
+
+    <Grid Padding="0" VerticalOptions="Fill" RowDefinitions="Auto,*">
+        <VerticalStackLayout
+            VerticalOptions="Start"
+            Padding="0"
+            Margin="0"
+            Grid.Row="0">
+            <Label 
+                Text="{Binding Title}"
+                TextColor="{StaticResource Primary}"
+                HorizontalOptions="Center"
+                Padding="10"
+                FontSize="20"
+                FontAttributes="Bold"/>
+            
+            
+            <Image 
+                Source="{Binding ImageSrc}"
+                Margin="0"
+                HorizontalOptions="Fill"/>
+            <Label 
+                Margin="0"
+                Padding="5"
+                Background="{StaticResource Tertiary}"
+                TextColor="White"
+                Text="{Binding LikesCount,StringFormat='Liczba polubień: {0}'}"/>
+            <Grid ColumnDefinitions="*,*,*" HorizontalOptions="Fill">
+                <Button Command="{Binding LikeCommand}" CornerRadius="0" Text="Polub"/>
+                <Button Command="{Binding DislikeCommand}" Grid.Column="1" CornerRadius="0" Text="Usuń"/>
+                <Button Command="{Binding LocalizationCommand}" Grid.Column="2" CornerRadius="0" Text="Lokalizacja"/>
+            </Grid>
+            <VerticalStackLayout Padding="10"
+                                 Spacing="10">
+                <Label Text="Opis"
+                       FontSize="20"/>
+                <Label Text="{Binding Desc}"/>
+            </VerticalStackLayout>
+            
+        </VerticalStackLayout>
+        <HorizontalStackLayout VerticalOptions="End"
+                               HorizontalOptions="Center"
+                               Grid.Row="1">
+            <Button Margin="10" Text="Poprzednie" Command="{Binding NextCommand}"/>
+            <Button Margin="10" Text="Następne" Command="{Binding PreviousCommand}"/>
+        </HorizontalStackLayout>
+    </Grid>
+
+</ContentPage>

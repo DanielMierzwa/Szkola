@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Notes.App.Views.NewNotePage"
+             Title="Dodaj notatkę"
+             Padding="10,0">
+    <Grid RowDefinitions="*,Auto" ColumnDefinitions="*,*">
+        <VerticalStackLayout Padding="20"
+                             Grid.ColumnSpan="2">
+            <Label Text="Tytuł"/>
+            <Entry Text="{Binding Title}"/>
+            <Label Text="Treść notatki"/>
+            <Editor Text="{Binding Content}"
+                    HeightRequest="60"/>
+            
+            <Label Text="Kategoria"/>
+            <Picker ItemsSource="{Binding Categories}" 
+                    ItemDisplayBinding="{Binding Name}"
+                    SelectedItem="{Binding SelectedCategory}"/>
+            <Label Text="{Binding Priority, StringFormat='Priorytet: {0}'}"/>
+            <Slider Value="{Binding Priority}" 
+                    Maximum="{Binding MaxValue}"
+                    IsEnabled="{Binding SliderActive}"/>
+            
+        </VerticalStackLayout>
+        <Button Text="Zapisz"   
+                Grid.Row="1"
+                IsEnabled="{Binding SaveIsPossible}"
+                Command="{Binding SaveCommand}"/>
+        <Button Text="Anuluj"
+                Grid.Row="1"
+                Grid.Column="1"
+                Command="{Binding GoBackCommand}"/>
+    </Grid>
+</ContentPage>

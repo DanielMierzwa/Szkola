@@ -1,0 +1,313 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|c:\\users\\public\\documents\\5d-task-19-polishpricehistory-danielmierzwa\\archiwum\\archiwum\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|solutionrelative:archiwum\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|c:\\users\\public\\documents\\5d-task-19-polishpricehistory-danielmierzwa\\archiwum\\archiwum\\models\\pricesprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|solutionrelative:archiwum\\models\\pricesprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|c:\\users\\public\\documents\\5d-task-19-polishpricehistory-danielmierzwa\\archiwum\\archiwum\\views\\statisticspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|solutionrelative:archiwum\\views\\statisticspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|c:\\users\\public\\documents\\5d-task-19-polishpricehistory-danielmierzwa\\archiwum\\archiwum\\viewmodels\\statisticsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|solutionrelative:archiwum\\viewmodels\\statisticsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|c:\\users\\public\\documents\\5d-task-19-polishpricehistory-danielmierzwa\\archiwum\\archiwum\\views\\productpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|solutionrelative:archiwum\\views\\productpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|c:\\users\\public\\documents\\5d-task-19-polishpricehistory-danielmierzwa\\archiwum\\archiwum\\views\\statisticspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|solutionrelative:archiwum\\views\\statisticspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|c:\\users\\public\\documents\\5d-task-19-polishpricehistory-danielmierzwa\\archiwum\\archiwum\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|solutionrelative:archiwum\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|c:\\users\\public\\documents\\5d-task-19-polishpricehistory-danielmierzwa\\archiwum\\archiwum\\views\\productpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|solutionrelative:archiwum\\views\\productpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|c:\\users\\public\\documents\\5d-task-19-polishpricehistory-danielmierzwa\\archiwum\\archiwum\\viewmodels\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|solutionrelative:archiwum\\viewmodels\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|c:\\users\\public\\documents\\5d-task-19-polishpricehistory-danielmierzwa\\archiwum\\archiwum\\views\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|solutionrelative:archiwum\\views\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|c:\\users\\public\\documents\\5d-task-19-polishpricehistory-danielmierzwa\\archiwum\\archiwum\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|solutionrelative:archiwum\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|c:\\users\\public\\documents\\5d-task-19-polishpricehistory-danielmierzwa\\archiwum\\archiwum\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|solutionrelative:archiwum\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|c:\\users\\public\\documents\\5d-task-19-polishpricehistory-danielmierzwa\\archiwum\\archiwum\\models\\productprice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|solutionrelative:archiwum\\models\\productprice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|c:\\users\\public\\documents\\5d-task-19-polishpricehistory-danielmierzwa\\archiwum\\archiwum\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|solutionrelative:archiwum\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|c:\\users\\public\\documents\\5d-task-19-polishpricehistory-danielmierzwa\\archiwum\\archiwum\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|solutionrelative:archiwum\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|c:\\users\\public\\documents\\5d-task-19-polishpricehistory-danielmierzwa\\archiwum\\archiwum\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|solutionrelative:archiwum\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|c:\\users\\public\\documents\\5d-task-19-polishpricehistory-danielmierzwa\\archiwum\\archiwum\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3604760F-AD59-4ECF-9252-596FAE7BBCAC}|Archiwum\\Archiwum.csproj|solutionrelative:archiwum\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StatisticsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\Views\\StatisticsPage.xaml",
+              "RelativeDocumentMoniker": "Archiwum\\Views\\StatisticsPage.xaml",
+              "ToolTip": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\Views\\StatisticsPage.xaml",
+              "RelativeToolTip": "Archiwum\\Views\\StatisticsPage.xaml",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAHUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-10-16T17:14:47.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StatisticsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\ViewModels\\StatisticsViewModel.cs",
+              "RelativeDocumentMoniker": "Archiwum\\ViewModels\\StatisticsViewModel.cs",
+              "ToolTip": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\ViewModels\\StatisticsViewModel.cs",
+              "RelativeToolTip": "Archiwum\\ViewModels\\StatisticsViewModel.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvzYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T17:10:46.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\Views\\ProductPage.xaml",
+              "RelativeDocumentMoniker": "Archiwum\\Views\\ProductPage.xaml",
+              "ToolTip": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\Views\\ProductPage.xaml",
+              "RelativeToolTip": "Archiwum\\Views\\ProductPage.xaml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-10-15T18:25:31.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PricesProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\Models\\PricesProvider.cs",
+              "RelativeDocumentMoniker": "Archiwum\\Models\\PricesProvider.cs",
+              "ToolTip": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\Models\\PricesProvider.cs",
+              "RelativeToolTip": "Archiwum\\Models\\PricesProvider.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-14T13:50:15.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Archiwum\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\Models\\Product.cs",
+              "RelativeToolTip": "Archiwum\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T17:03:09.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StatisticsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\Views\\StatisticsPage.xaml.cs",
+              "RelativeDocumentMoniker": "Archiwum\\Views\\StatisticsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\Views\\StatisticsPage.xaml.cs",
+              "RelativeToolTip": "Archiwum\\Views\\StatisticsPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T17:15:37.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\Views\\ProductPage.xaml.cs",
+              "RelativeDocumentMoniker": "Archiwum\\Views\\ProductPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\Views\\ProductPage.xaml.cs",
+              "RelativeToolTip": "Archiwum\\Views\\ProductPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-15T18:31:25.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "Archiwum\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "Archiwum\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA1wA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-15T17:05:30.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\ViewModels\\ProductViewModel.cs",
+              "RelativeDocumentMoniker": "Archiwum\\ViewModels\\ProductViewModel.cs",
+              "ToolTip": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\ViewModels\\ProductViewModel.cs",
+              "RelativeToolTip": "Archiwum\\ViewModels\\ProductViewModel.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-15T18:27:28.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\Views\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "Archiwum\\Views\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\Views\\MainPage.xaml.cs",
+              "RelativeToolTip": "Archiwum\\Views\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T17:39:36.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "Archiwum\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\MauiProgram.cs",
+              "RelativeToolTip": "Archiwum\\MauiProgram.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBwAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T17:14:48.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\Views\\MainPage.xaml",
+              "RelativeDocumentMoniker": "Archiwum\\Views\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\Views\\MainPage.xaml",
+              "RelativeToolTip": "Archiwum\\Views\\MainPage.xaml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-10-14T13:42:09.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductPrice.cs",
+              "DocumentMoniker": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\Models\\ProductPrice.cs",
+              "RelativeDocumentMoniker": "Archiwum\\Models\\ProductPrice.cs",
+              "ToolTip": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\Models\\ProductPrice.cs",
+              "RelativeToolTip": "Archiwum\\Models\\ProductPrice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-15T19:08:16.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "Archiwum\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\AppShell.xaml.cs",
+              "RelativeToolTip": "Archiwum\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T17:14:46.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Archiwum\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\App.xaml.cs",
+              "RelativeToolTip": "Archiwum\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T16:02:19.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\App.xaml",
+              "RelativeDocumentMoniker": "Archiwum\\App.xaml",
+              "ToolTip": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\App.xaml",
+              "RelativeToolTip": "Archiwum\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-10-16T16:02:20.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\AppShell.xaml",
+              "RelativeDocumentMoniker": "Archiwum\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\Public\\Documents\\5d-task-19-polishpricehistory-danielmierzwa\\Archiwum\\Archiwum\\AppShell.xaml",
+              "RelativeToolTip": "Archiwum\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-10-16T16:02:21.917Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

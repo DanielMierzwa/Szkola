@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:mobilna.ViewModels"
+             x:DataType="vm:MainViewModel"
+             x:Class="mobilna.MainPage"
+             Title="Strona główna">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="10">
+            <Label Text="Iloma kosćmi chcesz rzucić?"
+                   FontSize="16"
+                   HorizontalOptions="Center"/>
+            <Label Text="{Binding LiczbaKosci}"
+                   FontSize="30"
+                   HorizontalOptions="Center"/>
+            <Slider Value="{Binding LiczbaKosci}"
+                    Minimum="1"
+                    Maximum="9"/>
+            <VerticalStackLayout Margin="0,20">
+                <Label Text="Uwzględniać wartość zero?"/>
+                <Switch IsToggled="{Binding UwzgledniaZero}"
+                        HorizontalOptions="Start"/>
+            </VerticalStackLayout>
+            
+            <Button Text="Rzut koścmi" Command="{Binding LosujCommand}"/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

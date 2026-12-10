@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Archiwum.Views.MainPage"
+             xmlns:vm="clr-namespace:Archiwum.ViewModels"
+             xmlns:m="clr-namespace:Archiwum.Models"
+             x:DataType="vm:MainViewModel"
+             Title="Lista produktów">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="25">
+            <HorizontalStackLayout>
+                <SearchBar Placeholder="Wyszukaj produkt"
+                           Text="{Binding SearchText}"/>
+            </HorizontalStackLayout>
+            
+            <CollectionView ItemsSource="{Binding FilteredProducts}"
+                            SelectedItem="{Binding SelectedProduct}"
+                            SelectionMode="Single"
+                            SelectionChangedCommand="{Binding OpenProductPageCommand}"
+                            BackgroundColor="{StaticResource Gray100}">
+
+                <CollectionView.ItemTemplate>
+                    
+                    <DataTemplate>
+                        <VerticalStackLayout BackgroundColor="White" 
+                                             Margin="0,0,0,2">
+                            <VisualStateManager.VisualStateGroups>
+                                <VisualStateGroup Name="Selected">
+
+                                    <VisualState Name="Selected">
+                                        <VisualState.Setters>
+                                            <Setter
+                                            Property="BackgroundColor"
+                                            Value="{StaticResource White}" />
+                                        </VisualState.Setters>
+                                    </VisualState>
+
+
+                                </VisualStateGroup>
+                            </VisualStateManager.VisualStateGroups>
+                            <Label Text="{Binding Name}" 
+                                   FontSize="16"
+                                   FontAttributes="Bold"
+                                   Margin="15"/>
+                            <Grid ColumnDefinitions="*,*"
+                                  Margin="15,0,15,15">
+                                <Label Text="{Binding RecordCount, StringFormat='Liczba rekordów: {0}'}"
+                                       HorizontalOptions="Start"
+                                       FontSize="12"
+                                       TextColor="{StaticResource Gray500}"/>
+                                <Label Text="{Binding Latest.Price, StringFormat='Cena: {0} zł'}"
+                                       Grid.Column="1"
+                                       HorizontalOptions="End"
+                                       FontSize="12"
+                                        TextColor="{StaticResource Gray600}"/>
+                            </Grid>
+                            
+                            </VerticalStackLayout>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

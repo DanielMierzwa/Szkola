@@ -1,0 +1,152 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\J\u00F3zef\\Downloads\\Test003-Mierzwa-Daniel\\Daniel Mierzwa\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{04CAF27F-45DA-5316-F26D-A0AD279BAB60}|mobilna\\mobilna.csproj|c:\\users\\j\u00F3zef\\downloads\\test003-mierzwa-daniel\\daniel mierzwa\\mobilna\\viewmodels\\losowanieviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04CAF27F-45DA-5316-F26D-A0AD279BAB60}|mobilna\\mobilna.csproj|solutionrelative:mobilna\\viewmodels\\losowanieviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04CAF27F-45DA-5316-F26D-A0AD279BAB60}|mobilna\\mobilna.csproj|c:\\users\\j\u00F3zef\\downloads\\test003-mierzwa-daniel\\daniel mierzwa\\mobilna\\losowaniepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{04CAF27F-45DA-5316-F26D-A0AD279BAB60}|mobilna\\mobilna.csproj|solutionrelative:mobilna\\losowaniepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04CAF27F-45DA-5316-F26D-A0AD279BAB60}|mobilna\\mobilna.csproj|c:\\users\\j\u00F3zef\\downloads\\test003-mierzwa-daniel\\daniel mierzwa\\mobilna\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{04CAF27F-45DA-5316-F26D-A0AD279BAB60}|mobilna\\mobilna.csproj|solutionrelative:mobilna\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04CAF27F-45DA-5316-F26D-A0AD279BAB60}|mobilna\\mobilna.csproj|c:\\users\\j\u00F3zef\\downloads\\test003-mierzwa-daniel\\daniel mierzwa\\mobilna\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04CAF27F-45DA-5316-F26D-A0AD279BAB60}|mobilna\\mobilna.csproj|solutionrelative:mobilna\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04CAF27F-45DA-5316-F26D-A0AD279BAB60}|mobilna\\mobilna.csproj|c:\\users\\j\u00F3zef\\downloads\\test003-mierzwa-daniel\\daniel mierzwa\\mobilna\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04CAF27F-45DA-5316-F26D-A0AD279BAB60}|mobilna\\mobilna.csproj|solutionrelative:mobilna\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04CAF27F-45DA-5316-F26D-A0AD279BAB60}|mobilna\\mobilna.csproj|c:\\users\\j\u00F3zef\\downloads\\test003-mierzwa-daniel\\daniel mierzwa\\mobilna\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{04CAF27F-45DA-5316-F26D-A0AD279BAB60}|mobilna\\mobilna.csproj|solutionrelative:mobilna\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04CAF27F-45DA-5316-F26D-A0AD279BAB60}|mobilna\\mobilna.csproj|c:\\users\\j\u00F3zef\\downloads\\test003-mierzwa-daniel\\daniel mierzwa\\mobilna\\mobilna.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{04CAF27F-45DA-5316-F26D-A0AD279BAB60}|mobilna\\mobilna.csproj|solutionrelative:mobilna\\mobilna.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04CAF27F-45DA-5316-F26D-A0AD279BAB60}|mobilna\\mobilna.csproj|c:\\users\\j\u00F3zef\\downloads\\test003-mierzwa-daniel\\daniel mierzwa\\mobilna\\losowaniepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04CAF27F-45DA-5316-F26D-A0AD279BAB60}|mobilna\\mobilna.csproj|solutionrelative:mobilna\\losowaniepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\J\u00F3zef\\Downloads\\Test003-Mierzwa-Daniel\\Daniel Mierzwa\\mobilna\\AppShell.xaml",
+              "RelativeDocumentMoniker": "mobilna\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\J\u00F3zef\\Downloads\\Test003-Mierzwa-Daniel\\Daniel Mierzwa\\mobilna\\AppShell.xaml",
+              "RelativeToolTip": "mobilna\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-29T20:22:07.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LosowanieViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\J\u00F3zef\\Downloads\\Test003-Mierzwa-Daniel\\Daniel Mierzwa\\mobilna\\ViewModels\\LosowanieViewModel.cs",
+              "RelativeDocumentMoniker": "mobilna\\ViewModels\\LosowanieViewModel.cs",
+              "ToolTip": "C:\\Users\\J\u00F3zef\\Downloads\\Test003-Mierzwa-Daniel\\Daniel Mierzwa\\mobilna\\ViewModels\\LosowanieViewModel.cs",
+              "RelativeToolTip": "mobilna\\ViewModels\\LosowanieViewModel.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAiwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T20:14:14.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LosowaniePage.xaml",
+              "DocumentMoniker": "C:\\Users\\J\u00F3zef\\Downloads\\Test003-Mierzwa-Daniel\\Daniel Mierzwa\\mobilna\\LosowaniePage.xaml",
+              "RelativeDocumentMoniker": "mobilna\\LosowaniePage.xaml",
+              "ToolTip": "C:\\Users\\J\u00F3zef\\Downloads\\Test003-Mierzwa-Daniel\\Daniel Mierzwa\\mobilna\\LosowaniePage.xaml",
+              "RelativeToolTip": "mobilna\\LosowaniePage.xaml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-29T19:29:54.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LosowaniePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\J\u00F3zef\\Downloads\\Test003-Mierzwa-Daniel\\Daniel Mierzwa\\mobilna\\LosowaniePage.xaml.cs",
+              "RelativeDocumentMoniker": "mobilna\\LosowaniePage.xaml.cs",
+              "ToolTip": "C:\\Users\\J\u00F3zef\\Downloads\\Test003-Mierzwa-Daniel\\Daniel Mierzwa\\mobilna\\LosowaniePage.xaml.cs",
+              "RelativeToolTip": "mobilna\\LosowaniePage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T18:09:03.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\J\u00F3zef\\Downloads\\Test003-Mierzwa-Daniel\\Daniel Mierzwa\\mobilna\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "mobilna\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\J\u00F3zef\\Downloads\\Test003-Mierzwa-Daniel\\Daniel Mierzwa\\mobilna\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "mobilna\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T20:14:14.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\J\u00F3zef\\Downloads\\Test003-Mierzwa-Daniel\\Daniel Mierzwa\\mobilna\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "mobilna\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\J\u00F3zef\\Downloads\\Test003-Mierzwa-Daniel\\Daniel Mierzwa\\mobilna\\MainPage.xaml.cs",
+              "RelativeToolTip": "mobilna\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T20:01:07.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\J\u00F3zef\\Downloads\\Test003-Mierzwa-Daniel\\Daniel Mierzwa\\mobilna\\MainPage.xaml",
+              "RelativeDocumentMoniker": "mobilna\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\J\u00F3zef\\Downloads\\Test003-Mierzwa-Daniel\\Daniel Mierzwa\\mobilna\\MainPage.xaml",
+              "RelativeToolTip": "mobilna\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-29T20:01:04.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "mobilna",
+              "DocumentMoniker": "C:\\Users\\J\u00F3zef\\Downloads\\Test003-Mierzwa-Daniel\\Daniel Mierzwa\\mobilna\\mobilna.csproj",
+              "RelativeDocumentMoniker": "mobilna\\mobilna.csproj",
+              "ToolTip": "C:\\Users\\J\u00F3zef\\Downloads\\Test003-Mierzwa-Daniel\\Daniel Mierzwa\\mobilna\\mobilna.csproj",
+              "RelativeToolTip": "mobilna\\mobilna.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-29T19:40:32.334Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

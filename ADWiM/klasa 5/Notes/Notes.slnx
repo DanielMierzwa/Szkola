@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Notes.App/Notes.App.csproj" />
+  <Project Path="Notes.Data/Notes.Data.csproj" />
+  <Project Path="Notes.MigrationHelper/Notes.MigrationHelper.csproj" />
+</Solution>

@@ -1,0 +1,1 @@
+Ogólnie wszysciutko działa i wygląda na pierwszy rzut oka jak na screenach. Ale Bartosz C. wstawił mi 1 i napisał coś o złych marginesach i kolorach przycisków. Nie chciało mi się tego poprawiać, ale ja naprawdę nie wiem o co mu chodzi, bo na oko ja nie widzę różnicy.

@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="IPCalculator.App/IPCalculator.App.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="IPCalculator.Core/IPCalculator.Core.csproj" />
+  <Project Path="IPCalculator.Tester/IPCalculator.Tester.csproj" />
+  <Project Path="IPCalculator.Tests/IPCalculator.Tests.csproj" />
+</Solution>

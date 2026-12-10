@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="Notes.App.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:v="clr-namespace:Notes.App.Views"
+    Title="Notes.App">
+
+    <Shell.FlyoutHeader>
+        <Label Text="Menu"
+               BackgroundColor="White"
+               Padding="20,24"
+               FontSize="24"
+               FontAttributes="Bold"/>
+    </Shell.FlyoutHeader>
+    <ShellContent
+        Title="Notatki"
+        ContentTemplate="{DataTemplate v:MainPage}"
+        Icon="note_sticky_solid_full.png"
+        Route="MainPage" />
+    <ShellContent
+        Title="Kategorie"
+        ContentTemplate="{DataTemplate v:CategoryPage}"
+        Icon="layer_group_solid_full.png"
+        Route="CategoryPage" />
+    <Shell.FlyoutFooter>
+        <Label Text="Aplikacja do zarządzania notatkami"
+               Padding="5"
+               HorizontalOptions="Center"
+               FontSize="12"
+               FontAttributes="Italic"/>
+    </Shell.FlyoutFooter>
+
+</Shell>

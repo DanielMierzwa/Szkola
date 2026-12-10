@@ -1,0 +1,4 @@
+OS: Windows 11
+Środowiska Programistyczne: Microsoft Visual Studio 2026
+Emulator: Pixel 7 - API 36.0 (Android 16.0-API36)
+Języka programowania: C#, XAMLL

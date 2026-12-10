@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Archiwum.Views.ProductPage"
+             xmlns:vm="clr-namespace:Archiwum.ViewModels"
+             x:DataType="vm:ProductViewModel"
+             xmlns:m="clr-namespace:Archiwum.Models"
+             Title="Szczegóły produktu">
+    <VerticalStackLayout VerticalOptions="Start">
+        <Label 
+            Text="{Binding Name}"
+            TextColor="{StaticResource Primary}"
+            FontSize="Large"
+            Padding="10"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center"/>
+        <CollectionView ItemsSource="{Binding Prices}"
+                        IsGrouped="True"
+                        SelectionMode="None"
+                        HeightRequest="500">
+            <CollectionView.GroupHeaderTemplate>
+                <DataTemplate>
+                    <Border HorizontalOptions="Fill"
+                            Background="{StaticResource Tertiary}"
+                            Padding="20,10"
+                            Margin="10">
+                        <Border.StrokeShape>
+                            <RoundRectangle CornerRadius="20"/>
+                        </Border.StrokeShape>
+                        <Label Text="{Binding Year, StringFormat='Rok: {0}'}"
+                               HorizontalOptions="Center"
+                               VerticalOptions="Center"
+                               FontAttributes="Bold"
+                               TextColor="White"/>
+                    </Border>
+                    
+                </DataTemplate>
+            </CollectionView.GroupHeaderTemplate>
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="m:ProductPrice">
+                    <Grid Padding="10"
+                          ColumnDefinitions="*,Auto" 
+                          RowDefinitions="30">
+                        <Label Text="{Binding Price, StringFormat='{0:F2} zł'}"
+                               Grid.Column="0"
+                               FontSize="16"
+                               VerticalOptions="Start"/>
+                        <Label Text="{Binding Date, StringFormat='{0:MM.yyyy}'}"
+                               Grid.Column="1"
+                               FontSize="12"
+                               VerticalOptions="End"/>
+                        
+                    </Grid>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </VerticalStackLayout>
+</ContentPage>

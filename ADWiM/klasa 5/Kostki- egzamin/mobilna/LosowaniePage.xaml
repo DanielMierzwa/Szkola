@@ -1,0 +1,52 @@
+<ContentPage x:Class="mobilna.LosowaniePage"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:mobilna.ViewModels"
+
+             Title="Losowanie">
+    <Grid RowDefinitions="25,Auto,*,Auto" 
+          Padding="10"
+          ColumnSpacing="10"
+          ColumnDefinitions="*,*">
+        <Label Text="{Binding WylosowanaWartosc, StringFormat='Wylosowana wartosc: {0}'}"
+               Grid.Column="0"
+               Grid.ColumnSpan="2"
+               FontSize="20"
+               HorizontalOptions="Center"/>
+        <CollectionView Grid.Row="1"
+                        ItemsSource="{Binding WynikiRzutow}"
+                        Grid.ColumnSpan="2">
+            <CollectionView.ItemsLayout>
+                <GridItemsLayout 
+                    Orientation="Vertical"
+                    Span="3"/>
+            </CollectionView.ItemsLayout>
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Image Source="{Binding . ,StringFormat='kosc{0}.png'}"
+                            WidthRequest="130"
+                           HeightRequest="130"/>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+        <HorizontalStackLayout Grid.Column="0"
+                               Grid.Row="2"
+                               Grid.ColumnSpan="2"
+                               HorizontalOptions="Center">
+            <Label TextColor="#757575" FontSize="11" FontAttributes="Italic" Text="{Binding DateString, StringFormat='Ostatnie losowanie: {0}'}"/>
+        </HorizontalStackLayout>
+        
+        <Button Text="Losuj ponownie"
+                Command="{Binding LosujPonownieCommand}"
+                BackgroundColor="#512BD4"
+                Grid.Row="3"
+                Margin="5"/>
+        <Button Text="Powrót"
+                Command="{Binding WrocCommand}"
+                BackgroundColor="#424242"
+                Grid.Row="3"
+                Grid.Column="1"
+                Margin="5"/>
+
+    </Grid>
+</ContentPage>

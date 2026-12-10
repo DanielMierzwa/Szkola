@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Archiwum.Views.StatisticsPage"
+             xmlns:vm="clr-namespace:Archiwum.ViewModels"
+             x:DataType="vm:StatisticsViewModel">
+    <ScrollView>
+        <VerticalStackLayout Padding="20"
+                             Spacing="20">
+
+            <Border BackgroundColor="#AD1457">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="20"/>
+                </Border.StrokeShape>
+                <Grid ColumnDefinitions="Auto,*"
+                      RowDefinitions="40,Auto,*"
+                      Padding="20">
+                    <Image Source="sack_dollar_solid_full.png" 
+                           HeightRequest="100"
+                           Grid.RowSpan="2"
+                           Grid.Row="1"/>
+                    <Label Text="Najdroższy produkt"
+                           Grid.ColumnSpan="2"
+                           TextColor="White"
+                           FontAttributes="Bold"
+                           HorizontalOptions="Center"
+                           FontSize="16"/>
+                    <Label Text="{Binding TheMostExpensiveProductName}"
+                           Grid.Column="1"
+                           Grid.Row="1"
+                           FontAttributes="Italic"
+                           TextColor="White"/>
+                    <Label Text="{Binding TheMostExpensiveProductPrice, StringFormat='{0} zł'}"
+                           Grid.Column="1"
+                           Grid.Row="2"
+                           FontSize="24"
+                           HorizontalOptions="End"
+                           VerticalOptions="End"
+                           TextColor="White"/>
+                </Grid>
+            </Border>
+
+            <Border BackgroundColor="#00897B">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="20"/>
+                </Border.StrokeShape>
+                <Grid ColumnDefinitions="Auto,*"
+                      RowDefinitions="40,Auto,*"
+                      Padding="20">
+                    <Image Source="coins_solid_full.png" 
+                           HeightRequest="100"
+                           Grid.RowSpan="2"
+                           Grid.Row="1"/>
+                    <Label Text="Najtańszy produkt"
+                           Grid.ColumnSpan="2"
+                           TextColor="White"
+                           FontAttributes="Bold"
+                           HorizontalOptions="Center"
+                           FontSize="16"/>
+                    <Label Text="{Binding TheCheapestProductName}"
+                           Grid.Column="1"
+                           Grid.Row="1"
+                           FontAttributes="Italic"
+                           TextColor="White"/>
+                    <Label Text="{Binding TheCheapestProductPrice, StringFormat='{0} zł'}"
+                           Grid.Column="1"
+                           Grid.Row="2"
+                           FontSize="24"
+                           HorizontalOptions="End"
+                           VerticalOptions="End"
+                           TextColor="White"/>
+                </Grid>
+            </Border>
+
+            <Border BackgroundColor="#4A148C">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="20"/>
+                </Border.StrokeShape>
+                <Grid ColumnDefinitions="Auto,*"
+                      RowDefinitions="40,Auto,*"
+                      Padding="20">
+                    <Image Source="arrow_trend_up_solid_full.png" 
+                           HeightRequest="100"
+                           Grid.RowSpan="2"
+                           Grid.Row="1"/>
+                    <Label Text="Największy wzrost ceny "
+                           Grid.ColumnSpan="2"
+                           TextColor="White"
+                           FontAttributes="Bold"
+                           HorizontalOptions="Center"
+                           FontSize="16"/>
+                    <Label Text="{Binding TheBiggestPriceRiseProductName}"
+                           Grid.Column="1"
+                           Grid.Row="1"
+                           FontAttributes="Italic"
+                           TextColor="White"/>
+                    <Label Text="{Binding TheBiggestPriceRisePercent, StringFormat='{0} %'}"
+                           Grid.Column="1"
+                           Grid.Row="2"
+                           FontSize="24"
+                           HorizontalOptions="End"
+                           VerticalOptions="End"
+                           TextColor="White"/>
+                </Grid>
+            </Border>
+
+            <Border BackgroundColor="#546E7A">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="20"/>
+                </Border.StrokeShape>
+                <Grid ColumnDefinitions="Auto,*"
+                        RowDefinitions="40,Auto,*"
+                        Padding="20">
+                    <Image Source="arrow_trend_down_solid_full.png" 
+                             HeightRequest="100"
+                             Grid.RowSpan="2"
+                             Grid.Row="1"/>
+                    <Label Text="Największy spadek ceny "
+                             Grid.ColumnSpan="2"
+                             TextColor="White"
+                             FontAttributes="Bold"
+                             HorizontalOptions="Center"
+                             FontSize="16"/>
+                    <Label Text="{Binding TheBiggestPriceFallProductName}"
+                             Grid.Column="1"
+                             Grid.Row="1"
+                             FontAttributes="Italic"
+                             TextColor="White"/>
+                    <Label Text="{Binding TheBiggestPriceFallPercent, StringFormat='{0} %'}"
+                             Grid.Column="1"
+                             Grid.Row="2"
+                             FontSize="24"
+                             HorizontalOptions="End"
+                             VerticalOptions="End"
+                             TextColor="White"/>
+                </Grid>
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+    
+</ContentPage>
